@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<div class="card" style="max-width:420px;margin:60px auto;">
+  <h1>Sign in</h1>
+  <p class="sub">Claims administration &mdash; authorised users only.</p>
+  {% if error %}<div class="error" id="login-error">{{ error }}</div>{% endif %}
+  <form method="post" id="login-form">
+    <div class="field">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" autocomplete="off" required>
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+    </div>
+    <button type="submit" id="btn-signin">Sign in</button>
+  </form>
+</div>
+{% endblock %}

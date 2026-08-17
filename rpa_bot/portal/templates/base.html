@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}ClaimsPortal{% endblock %} &middot; Shannon Mutual</title>
+  <style>
+    :root {
+      --navy: #10243e;
+      --navy-light: #1d3a5f;
+      --accent: #0f766e;
+      --line: #cbd5e1;
+      --bg: #eef2f6;
+      --err: #b91c1c;
+      --ok: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: #1e293b;
+      font-size: 15px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header .brand { font-weight: 700; letter-spacing: .3px; }
+    header .brand span { font-weight: 400; opacity: .75; margin-left: 8px; }
+    header nav a {
+      color: #cbd5e1; text-decoration: none; margin-left: 18px; font-size: 14px;
+    }
+    header nav a:hover { color: #fff; text-decoration: underline; }
+    main { max-width: 880px; margin: 28px auto; padding: 0 20px; }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: 4px;
+      padding: 22px 26px; box-shadow: 0 1px 2px rgba(15,23,42,.06);
+    }
+    h1 { font-size: 20px; margin: 0 0 4px; color: var(--navy); }
+    .sub { color: #64748b; font-size: 13px; margin: 0 0 20px; }
+    label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+    input[type=text], input[type=password], input[type=date], input[type=number], textarea, select {
+      width: 100%; padding: 8px 10px; border: 1px solid var(--line);
+      border-radius: 3px; font: inherit; background: #fff;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .field { margin-bottom: 16px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    button {
+      background: var(--accent); color: #fff; border: 0; padding: 10px 20px;
+      border-radius: 3px; font: inherit; font-weight: 600; cursor: pointer;
+    }
+    button:hover { background: #0d5f59; }
+    .error { color: var(--err); background: #fef2f2; border: 1px solid #fecaca;
+             padding: 9px 12px; border-radius: 3px; margin-bottom: 16px; font-size: 14px; }
+    .ok { color: var(--ok); background: #f0fdf4; border: 1px solid #bbf7d0;
+          padding: 12px 14px; border-radius: 3px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; color: var(--navy); font-size: 12px; text-transform: uppercase;
+         letter-spacing: .4px; }
+    .ref { font-family: Consolas, monospace; font-size: 17px; font-weight: 700; color: var(--navy); }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px;
+            font-weight: 600; background: #e2e8f0; color: #334155; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Shannon Mutual <span>ClaimsPortal v3.2</span></div>
+    <nav>
+      {% if session.get('user') %}
+        <a href="/claims/new">New claim</a>
+        <a href="/claims">Claim register</a>
+        <a href="/logout">Sign out ({{ session['user'] }})</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

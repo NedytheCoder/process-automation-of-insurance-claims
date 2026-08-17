@@ -1,0 +1,18 @@
+
+    To:      eoin.kelly@example.ie
+    From:    claims@shannonmutual.ie
+    Subject: Your claim notification FNOL-9020 - further information needed
+    Dear Eoin Kelly,
+    Thank you for notifying us of the incident on 2026-07-10.
+    Before we can open a claim we need to resolve the following: 1. Unfortunately our records show the policy was not active on the date of the incident.
+
+        Please reply to this email with the corrected details, quoting reference
+        FNOL-9020. If you believe the information you gave was correct,
+        call us on 01 555 0100 and we will review the policy record with you.
+        Kind regards,
+        Claims Department
+        Shannon Mutual Insurance
+        --
+        Generated automatically by the FNOL intake bot on
+        29 July 2026 at 15:30.
+        Rule(s) triggered: POLICY_NOT_ACTIVE

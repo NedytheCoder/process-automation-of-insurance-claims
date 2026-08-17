@@ -1,0 +1,18 @@
+
+    To:      unknown@example.ie
+    From:    claims@shannonmutual.ie
+    Subject: Your claim notification FNOL-9018 - further information needed
+    Dear Unknown Claimant,
+    Thank you for notifying us of the incident on 2026-07-05.
+    Before we can open a claim we need to resolve the following: 1. Unfortunately we cannot trace a policy under the number you quoted.
+
+        Please reply to this email with the corrected details, quoting reference
+        FNOL-9018. If you believe the information you gave was correct,
+        call us on 01 555 0100 and we will review the policy record with you.
+        Kind regards,
+        Claims Department
+        Shannon Mutual Insurance
+        --
+        Generated automatically by the FNOL intake bot on
+        29 July 2026 at 15:30.
+        Rule(s) triggered: POLICY_NOT_FOUND

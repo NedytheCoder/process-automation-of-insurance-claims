@@ -1,0 +1,2293 @@
+{
+  "summary": {
+    "run_at": "2026-07-25T23:18:42",
+    "model": "o4-mini",
+    "claims_triaged": 17,
+    "claims_attempted": 17,
+    "band_distribution": {
+      "FAST_TRACK": 6,
+      "COMPLEX": 4,
+      "STANDARD": 4,
+      "SIU_REFERRAL": 3
+    },
+    "total_tool_calls": 60,
+    "total_seconds": 224.34,
+    "avg_seconds_per_claim": 13.2,
+    "total_input_tokens": 109989,
+    "total_output_tokens": 24551
+  },
+  "results": [
+    {
+      "claim_ref": "CLM-7001",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "FAST_TRACK: With a net exposure of EUR 340 well under the EUR 1,500 fast-track limit, clear liability for reversing into a bollard, no injuries and a low fraud score of 15, this claim qualifies for automatic settlement. Please confirm damage is limited to the described rear bumper scuff and crack before payment.",
+      "tool_calls": 3,
+      "seconds": 11.71,
+      "usage": {
+        "input_tokens": 5407,
+        "output_tokens": 1050
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7001"
+          },
+          "result": {
+            "claim_ref": "CLM-7001",
+            "estimate_eur": 640.0,
+            "policy_excess_eur": 300,
+            "net_insurer_exposure_eur": 340.0,
+            "exposure_band": "low",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7001"
+          },
+          "result": {
+            "claim_ref": "CLM-7001",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 2 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 77 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7001",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "FAST_TRACK: With a net exposure of EUR 340 well under the EUR 1,500 fast-track limit, clear liability for reversing into a bollard, no injuries and a low fraud score of 15, this claim qualifies for automatic settlement. Please confirm damage is limited to the described rear bumper scuff and crack before payment."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7001",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim CLM-7001 is routed to auto_settlement under the FAST_TRACK band. With a net insurer exposure of EUR 340 (well under the EUR 1,500 fast-track threshold), liability is clear for the reversing scrape on a bollard, there are no injuries, and the fraud indicators score is low at 15. Please verify that the only damage is the rear bumper scuff and crack described before issuing payment."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7002",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "FAST_TRACK: net insurer exposure is only EUR 80 under a comprehensive policy, no personal injury or disputed fault, and fraud score is low. Coverage for windscreen glass should be confirmed.",
+      "tool_calls": 4,
+      "seconds": 14.77,
+      "usage": {
+        "input_tokens": 7200,
+        "output_tokens": 1556
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7002"
+          },
+          "result": {
+            "claim_ref": "CLM-7002",
+            "estimate_eur": 380.0,
+            "policy_excess_eur": 300,
+            "net_insurer_exposure_eur": 80.0,
+            "exposure_band": "low",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7002"
+          },
+          "result": {
+            "claim_ref": "CLM-7002",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 0 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 244 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100067"
+          },
+          "result": {
+            "policy_no": "SM-100067",
+            "holder_name": "Grainne McLoughlin",
+            "holder_email": "grainne.mcloughlin@example.ie",
+            "vehicle_reg": "181-D-10909",
+            "vehicle_make": "Renault",
+            "vehicle_model": "Clio",
+            "vehicle_year": 2018,
+            "cover_type": "Comprehensive",
+            "excess_eur": 300,
+            "start_date": "2025-11-18",
+            "end_date": "2026-11-18",
+            "status": "Active",
+            "ncb_years": 11,
+            "annual_premium_eur": 521.66,
+            "policy_age_days": 244
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7002",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "FAST_TRACK: net insurer exposure is only EUR 80 under a comprehensive policy, no personal injury or disputed fault, and fraud score is low. Coverage for windscreen glass should be confirmed."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7002",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim CLM-7002 has been placed on the FAST_TRACK band and routed to auto_settlement. The net insurer exposure is only EUR 80 after the EUR 300 excess on a clear windscreen-only damage under a comprehensive policy, there is no injury or liability dispute, and the low fraud score of 15 presents no meaningful red flags. Please confirm that windscreen glass cover applies."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7003",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "Fast-track eligibility: net exposure \u20ac220 under the \u20ac1,500 fast-track limit, liability is clear (other driver left a note), no injuries, and a low fraud score of 15. Proceed to auto-settlement.",
+      "tool_calls": 3,
+      "seconds": 10.82,
+      "usage": {
+        "input_tokens": 5322,
+        "output_tokens": 1328
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7003"
+          },
+          "result": {
+            "claim_ref": "CLM-7003",
+            "estimate_eur": 720.0,
+            "policy_excess_eur": 500,
+            "net_insurer_exposure_eur": 220.0,
+            "exposure_band": "low",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7003"
+          },
+          "result": {
+            "claim_ref": "CLM-7003",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 3 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 159 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7003",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "Fast-track eligibility: net exposure \u20ac220 under the \u20ac1,500 fast-track limit, liability is clear (other driver left a note), no injuries, and a low fraud score of 15. Proceed to auto-settlement."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7003",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is fast-tracked to auto-settlement: the insurer\u2019s net exposure is just \u20ac220 (well under the \u20ac1,500 fast-track ceiling), liability is clear (another driver admitted fault via a note), there are no injuries, and the fraud score is low at 15."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7004",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "This is a low-value claim for a wing mirror (EUR 295), which sits below the EUR 300 policy excess so insurer exposure is zero. There are no injuries, liability is clear, and the fraud score is low. Route as FAST_TRACK for auto settlement; handler should simply confirm the damage and cost estimate.",
+      "tool_calls": 4,
+      "seconds": 11.18,
+      "usage": {
+        "input_tokens": 7305,
+        "output_tokens": 1104
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100099"
+          },
+          "result": {
+            "policy_no": "SM-100099",
+            "holder_name": "Darragh Murray",
+            "holder_email": "darragh.murray@example.ie",
+            "vehicle_reg": "232-WX-98033",
+            "vehicle_make": "Renault",
+            "vehicle_model": "Clio",
+            "vehicle_year": 2023,
+            "cover_type": "Comprehensive",
+            "excess_eur": 300,
+            "start_date": "2026-03-21",
+            "end_date": "2027-03-21",
+            "status": "Active",
+            "ncb_years": 1,
+            "annual_premium_eur": 1069.92,
+            "policy_age_days": 121
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7004"
+          },
+          "result": {
+            "claim_ref": "CLM-7004",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 1 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 121 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "1 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7004"
+          },
+          "result": {
+            "claim_ref": "CLM-7004",
+            "estimate_eur": 295.0,
+            "policy_excess_eur": 300,
+            "net_insurer_exposure_eur": 0.0,
+            "exposure_band": "low",
+            "below_excess": true,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7004",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "This is a low-value claim for a wing mirror (EUR 295), which sits below the EUR 300 policy excess so insurer exposure is zero. There are no injuries, liability is clear, and the fraud score is low. Route as FAST_TRACK for auto settlement; handler should simply confirm the damage and cost estimate."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7004",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is routed to FAST_TRACK for auto settlement. The repair estimate (\u20ac295) is below the \u20ac300 excess (zero net exposure), liability is clear, no injuries are involved, and the fraud score is low. A handler should proceed to confirm the damage and cost estimate."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7005",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "Fast-track settlement is appropriate for a low-value EUR 510 repair with clear liability (trolley damage in a supermarket car park), no injuries, and a low fraud score (15). The net insurer exposure is well under the EUR 1,500 fast-track threshold. No further handler review is needed.",
+      "tool_calls": 4,
+      "seconds": 13.73,
+      "usage": {
+        "input_tokens": 7302,
+        "output_tokens": 1445
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100158"
+          },
+          "result": {
+            "policy_no": "SM-100158",
+            "holder_name": "Sorcha Walsh",
+            "holder_email": "sorcha.walsh@example.ie",
+            "vehicle_reg": "191-LK-71720",
+            "vehicle_make": "Opel",
+            "vehicle_model": "Astra",
+            "vehicle_year": 2019,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2025-08-22",
+            "end_date": "2026-08-22",
+            "status": "Active",
+            "ncb_years": 12,
+            "annual_premium_eur": 1235.81,
+            "policy_age_days": 332
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7005"
+          },
+          "result": {
+            "claim_ref": "CLM-7005",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 0 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 332 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7005"
+          },
+          "result": {
+            "claim_ref": "CLM-7005",
+            "estimate_eur": 510.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 260.0,
+            "exposure_band": "low",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7005",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "Fast-track settlement is appropriate for a low-value EUR 510 repair with clear liability (trolley damage in a supermarket car park), no injuries, and a low fraud score (15). The net insurer exposure is well under the EUR 1,500 fast-track threshold. No further handler review is needed."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7005",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is routed for fast-track auto settlement."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7006",
+      "triage_band": "FAST_TRACK",
+      "routed_to": "auto_settlement",
+      "fraud_score": 15,
+      "rationale": "Net insurer exposure is only \u20ac180, well under our \u20ac1,500 fast-track ceiling, with clear self-inflicted alloy damage, no injuries and a low fraud score of 15. Route to auto_settlement. Please verify the estimate covers all repair work and there are no hidden damages.",
+      "tool_calls": 4,
+      "seconds": 12.41,
+      "usage": {
+        "input_tokens": 7305,
+        "output_tokens": 1315
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100158"
+          },
+          "result": {
+            "policy_no": "SM-100158",
+            "holder_name": "Sorcha Walsh",
+            "holder_email": "sorcha.walsh@example.ie",
+            "vehicle_reg": "191-LK-71720",
+            "vehicle_make": "Opel",
+            "vehicle_model": "Astra",
+            "vehicle_year": 2019,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2025-08-22",
+            "end_date": "2026-08-22",
+            "status": "Active",
+            "ncb_years": 12,
+            "annual_premium_eur": 1235.81,
+            "policy_age_days": 332
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7006"
+          },
+          "result": {
+            "claim_ref": "CLM-7006",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 0 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 332 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7006"
+          },
+          "result": {
+            "claim_ref": "CLM-7006",
+            "estimate_eur": 430.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 180.0,
+            "exposure_band": "low",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7006",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement",
+            "fraud_score": 15,
+            "rationale": "Net insurer exposure is only \u20ac180, well under our \u20ac1,500 fast-track ceiling, with clear self-inflicted alloy damage, no injuries and a low fraud score of 15. Route to auto_settlement. Please verify the estimate covers all repair work and there are no hidden damages."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7006",
+            "triage_band": "FAST_TRACK",
+            "routed_to": "auto_settlement"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim CLM-7006 is fast-tracked to auto_settlement. The net insurer exposure is \u20ac180, comfortably below our \u20ac1,500 fast-track ceiling, liability is straightforward kerb damage with no third-party involvement or injuries, and the fraud score is low at 15. Please verify the repair estimate fully covers the damage with no hidden issues."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7007",
+      "triage_band": "COMPLEX",
+      "routed_to": "senior_adjuster",
+      "fraud_score": 35,
+      "rationale": "Claim involves a reported neck injury and the repair estimate of EUR 4200 exceeds fast-track limits; moderate fraud indicators further counsel senior adjuster review. Adjuster should confirm medical details and note absence of Garda report.",
+      "tool_calls": 4,
+      "seconds": 16.38,
+      "usage": {
+        "input_tokens": 7153,
+        "output_tokens": 1816
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100059"
+          },
+          "result": {
+            "policy_no": "SM-100059",
+            "holder_name": "Cormac Murray",
+            "holder_email": "cormac.murray@example.ie",
+            "vehicle_reg": "221-KE-1174",
+            "vehicle_make": "Volkswagen",
+            "vehicle_model": "Golf",
+            "vehicle_year": 2022,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2026-06-20",
+            "end_date": "2027-06-20",
+            "status": "Active",
+            "ncb_years": 10,
+            "annual_premium_eur": 852.85,
+            "policy_age_days": 30
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7007"
+          },
+          "result": {
+            "claim_ref": "CLM-7007",
+            "estimate_eur": 4200.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 3950.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7007"
+          },
+          "result": {
+            "claim_ref": "CLM-7007",
+            "fraud_score": 35,
+            "triggered": [
+              "no_police_report",
+              "recent_policy_inception"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 0 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": true,
+                "weight": 20,
+                "detail": "policy incepted 30 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7007",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster",
+            "fraud_score": 35,
+            "rationale": "Claim involves a reported neck injury and the repair estimate of EUR 4200 exceeds fast-track limits; moderate fraud indicators further counsel senior adjuster review. Adjuster should confirm medical details and note absence of Garda report."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7007",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "I have routed CLM-7007 to the COMPLEX band because the claimant reports a neck injury (even if unadmitted medically) and the repair estimate of EUR 4 200 exceeds our fast-track ceiling. The fraud score is 35, reflecting the new policy and lack of a Garda report, so a senior adjuster should verify medical involvement and investigate further."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7008",
+      "triage_band": "COMPLEX",
+      "routed_to": "senior_adjuster",
+      "fraud_score": 15,
+      "rationale": "This claim involves a significant repair cost of \u20ac8,900 and a personal injury element (airbag deployment and GP assessment), which requires reserve for medical and potential litigation. Liability appears straightforward but the injury and medium-high exposure warrant senior adjuster review. Verify if a Garda report exists.",
+      "tool_calls": 3,
+      "seconds": 11.25,
+      "usage": {
+        "input_tokens": 5672,
+        "output_tokens": 1231
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7008"
+          },
+          "result": {
+            "claim_ref": "CLM-7008",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 1 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 169 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7008"
+          },
+          "result": {
+            "claim_ref": "CLM-7008",
+            "estimate_eur": 8900.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 8650.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7008",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster",
+            "fraud_score": 15,
+            "rationale": "This claim involves a significant repair cost of \u20ac8,900 and a personal injury element (airbag deployment and GP assessment), which requires reserve for medical and potential litigation. Liability appears straightforward but the injury and medium-high exposure warrant senior adjuster review. Verify if a Garda report exists."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7008",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is triaged as COMPLEX and routed to the senior adjuster because it involves a substantial repair estimate (\u20ac8,900 net to the insurer) and a personal injury component (airbag deployment and GP assessment), both of which carry litigation and reserve risk that exceed fast-track or standard handling. The adjuster should confirm whether a Garda (police) report was filed and ensure appropriate medical reserves."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7009",
+      "triage_band": "STANDARD",
+      "routed_to": "claims_handler",
+      "fraud_score": 0,
+      "rationale": "This is a straightforward property damage claim under a comprehensive policy with clear liability assigned to the other driver (ran a stop sign) and no injuries or fraud indicators. The repair estimate of \u20ac7,350 (net exposure \u20ac6,350) exceeds our fast-track limit (\u20ac1,500), so it requires manual handling under the standard process. Please verify policy coverage limits and coordinate repairs.",
+      "tool_calls": 4,
+      "seconds": 14.71,
+      "usage": {
+        "input_tokens": 7390,
+        "output_tokens": 1704
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100214"
+          },
+          "result": {
+            "policy_no": "SM-100214",
+            "holder_name": "Saoirse Murphy",
+            "holder_email": "saoirse.murphy@example.ie",
+            "vehicle_reg": "241-T-16251",
+            "vehicle_make": "Audi",
+            "vehicle_model": "A4",
+            "vehicle_year": 2024,
+            "cover_type": "Comprehensive",
+            "excess_eur": 1000,
+            "start_date": "2026-01-17",
+            "end_date": "2027-01-17",
+            "status": "Active",
+            "ncb_years": 7,
+            "annual_premium_eur": 1003.18,
+            "policy_age_days": 184
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7009"
+          },
+          "result": {
+            "claim_ref": "CLM-7009",
+            "fraud_score": 0,
+            "triggered": [],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 1 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": false,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 184 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7009"
+          },
+          "result": {
+            "claim_ref": "CLM-7009",
+            "estimate_eur": 7350.0,
+            "policy_excess_eur": 1000,
+            "net_insurer_exposure_eur": 6350.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7009",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler",
+            "fraud_score": 0,
+            "rationale": "This is a straightforward property damage claim under a comprehensive policy with clear liability assigned to the other driver (ran a stop sign) and no injuries or fraud indicators. The repair estimate of \u20ac7,350 (net exposure \u20ac6,350) exceeds our fast-track limit (\u20ac1,500), so it requires manual handling under the standard process. Please verify policy coverage limits and coordinate repairs."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7009",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is straight property damage with clear liability (the other driver ran a stop sign), no personal injury, and no fraud concerns. The repair estimate (\u20ac7,350) exceeds our \u20ac1,500 fast-track threshold, so we route it to a claims handler under the standard process. Please confirm coverage limits and proceed with assessing repair arrangements."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7010",
+      "triage_band": "STANDARD",
+      "routed_to": "claims_handler",
+      "fraud_score": 0,
+      "rationale": "I have assigned this claim to STANDARD because the repair estimate of \u20ac2,850 sits above our \u20ac1,500 fast-track ceiling even though liability is clear (overnight break-in) and there are no personal injuries or fraud indicators. Please confirm the Garda report was received and proceed with a normal handler review.",
+      "tool_calls": 4,
+      "seconds": 11.82,
+      "usage": {
+        "input_tokens": 7099,
+        "output_tokens": 914
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100158"
+          },
+          "result": {
+            "policy_no": "SM-100158",
+            "holder_name": "Sorcha Walsh",
+            "holder_email": "sorcha.walsh@example.ie",
+            "vehicle_reg": "191-LK-71720",
+            "vehicle_make": "Opel",
+            "vehicle_model": "Astra",
+            "vehicle_year": 2019,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2025-08-22",
+            "end_date": "2026-08-22",
+            "status": "Active",
+            "ncb_years": 12,
+            "annual_premium_eur": 1235.81,
+            "policy_age_days": 332
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7010"
+          },
+          "result": {
+            "claim_ref": "CLM-7010",
+            "estimate_eur": 2850.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 2600.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7010"
+          },
+          "result": {
+            "claim_ref": "CLM-7010",
+            "fraud_score": 0,
+            "triggered": [],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 2 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": false,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 332 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7010",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler",
+            "fraud_score": 0,
+            "rationale": "I have assigned this claim to STANDARD because the repair estimate of \u20ac2,850 sits above our \u20ac1,500 fast-track ceiling even though liability is clear (overnight break-in) and there are no personal injuries or fraud indicators. Please confirm the Garda report was received and proceed with a normal handler review."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7010",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim has been routed to STANDARD in the claims_handler queue because the repair estimate (\u20ac2,850) exceeds our \u20ac1,500 fast-track limit, with clear liability and no injuries or fraud indicators. Please confirm receipt of the Garda report and proceed with normal assessment."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7011",
+      "triage_band": "STANDARD",
+      "routed_to": "claims_handler",
+      "fraud_score": 15,
+      "rationale": "This is a straightforward single-vehicle own-damage deer strike claim with no injuries, clear liability and a low fraud score. However, the repair estimate of \u20ac5,600 exceeds our fast-track ceiling, so it requires manual handling by a claims handler.",
+      "tool_calls": 4,
+      "seconds": 14.36,
+      "usage": {
+        "input_tokens": 7085,
+        "output_tokens": 1622
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100188"
+          },
+          "result": {
+            "policy_no": "SM-100188",
+            "holder_name": "Orla Smith",
+            "holder_email": "orla.smith@example.ie",
+            "vehicle_reg": "201-WH-95629",
+            "vehicle_make": "Renault",
+            "vehicle_model": "Clio",
+            "vehicle_year": 2020,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2025-09-12",
+            "end_date": "2026-09-12",
+            "status": "Active",
+            "ncb_years": 10,
+            "annual_premium_eur": 1803.23,
+            "policy_age_days": 311
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7011"
+          },
+          "result": {
+            "claim_ref": "CLM-7011",
+            "estimate_eur": 5600.0,
+            "policy_excess_eur": 250,
+            "net_insurer_exposure_eur": 5350.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7011"
+          },
+          "result": {
+            "claim_ref": "CLM-7011",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 2 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 311 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7011",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler",
+            "fraud_score": 15,
+            "rationale": "This is a straightforward single-vehicle own-damage deer strike claim with no injuries, clear liability and a low fraud score. However, the repair estimate of \u20ac5,600 exceeds our fast-track ceiling, so it requires manual handling by a claims handler."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7011",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is a clear-cut own-damage incident (hitting a deer), with no injuries and no meaningful fraud indicators (fraud score 15). The repair estimate (\u20ac5,600) exceeds our fast-track limit (\u20ac1,500), so it needs a handler to oversee settlement. I have routed it to STANDARD in the claims_handler queue."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7012",
+      "triage_band": "STANDARD",
+      "routed_to": "claims_handler",
+      "fraud_score": 15,
+      "rationale": "Triage as STANDARD: the incident is a straightforward storm damage with clear liability and no injuries or significant fraud indicators, but the repair estimate (EUR 3,900) exceeds our EUR 1,500 fast-track auto-settlement limit. Please assign to a handler for further assessment and reserve setup; verify any potential hidden damage under the roof and glass repairs.",
+      "tool_calls": 5,
+      "seconds": 17.22,
+      "usage": {
+        "input_tokens": 8972,
+        "output_tokens": 1964
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100067"
+          },
+          "result": {
+            "policy_no": "SM-100067",
+            "holder_name": "Grainne McLoughlin",
+            "holder_email": "grainne.mcloughlin@example.ie",
+            "vehicle_reg": "181-D-10909",
+            "vehicle_make": "Renault",
+            "vehicle_model": "Clio",
+            "vehicle_year": 2018,
+            "cover_type": "Comprehensive",
+            "excess_eur": 300,
+            "start_date": "2025-11-18",
+            "end_date": "2026-11-18",
+            "status": "Active",
+            "ncb_years": 11,
+            "annual_premium_eur": 521.66,
+            "policy_age_days": 244
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "get_claim_history",
+          "input": {
+            "policy_no": "SM-100067"
+          },
+          "result": {
+            "policy_no": "SM-100067",
+            "prior_claim_count": 0,
+            "claims_in_last_24_months": 0,
+            "repudiated_count": 0,
+            "withdrawn_count": 0,
+            "total_settled_eur": 0,
+            "claims": []
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7012"
+          },
+          "result": {
+            "claim_ref": "CLM-7012",
+            "fraud_score": 15,
+            "triggered": [
+              "no_police_report"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 3 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 244 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "assess_financial_exposure",
+          "input": {
+            "claim_ref": "CLM-7012"
+          },
+          "result": {
+            "claim_ref": "CLM-7012",
+            "estimate_eur": 3900.0,
+            "policy_excess_eur": 300,
+            "net_insurer_exposure_eur": 3600.0,
+            "exposure_band": "medium",
+            "below_excess": false,
+            "authority_limits": {
+              "fast_track_max_cost": 1500,
+              "complex_cost_eur": 15000
+            }
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7012",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler",
+            "fraud_score": 15,
+            "rationale": "Triage as STANDARD: the incident is a straightforward storm damage with clear liability and no injuries or significant fraud indicators, but the repair estimate (EUR 3,900) exceeds our EUR 1,500 fast-track auto-settlement limit. Please assign to a handler for further assessment and reserve setup; verify any potential hidden damage under the roof and glass repairs."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7012",
+            "triage_band": "STANDARD",
+            "routed_to": "claims_handler"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is triaged as STANDARD: clear non-fault storm damage with no injuries and low fraud risk, but the EUR 3,900 repair cost exceeds the fast-track limit, so it needs a handler for accuracy and reserve review."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7013",
+      "triage_band": "COMPLEX",
+      "routed_to": "senior_adjuster",
+      "fraud_score": 0,
+      "rationale": "This claim involves a multi-vehicle collision with a passenger suffering a suspected fractured wrist and the driver reporting significant back pain, together with an estimated repair or replacement cost of \u20ac21,500. The presence of personal injury alone makes it complex and reserves litigation potential, and the high vehicle exposure further supports a senior adjuster review. Please verify the Garda report details and medical assessments before proceeding.",
+      "tool_calls": 2,
+      "seconds": 9.31,
+      "usage": {
+        "input_tokens": 4032,
+        "output_tokens": 1024
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7013"
+          },
+          "result": {
+            "claim_ref": "CLM-7013",
+            "fraud_score": 0,
+            "triggered": [],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 1 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": false,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 82 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7013",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster",
+            "fraud_score": 0,
+            "rationale": "This claim involves a multi-vehicle collision with a passenger suffering a suspected fractured wrist and the driver reporting significant back pain, together with an estimated repair or replacement cost of \u20ac21,500. The presence of personal injury alone makes it complex and reserves litigation potential, and the high vehicle exposure further supports a senior adjuster review. Please verify the Garda report details and medical assessments before proceeding."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7013",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "Triage decision recorded: COMPLEX, routed to senior_adjuster."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7014",
+      "triage_band": "COMPLEX",
+      "routed_to": "senior_adjuster",
+      "fraud_score": 0,
+      "rationale": "This claim involves a motorcyclist with leg injuries taken by ambulance and liability is disputed at the junction. Injury outranks repair value and contested responsibility creates litigation risk, so it should be handled as Complex by a senior adjuster. Please verify the Garda report and liability evidence.",
+      "tool_calls": 3,
+      "seconds": 15.81,
+      "usage": {
+        "input_tokens": 5789,
+        "output_tokens": 1839
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7014"
+          },
+          "result": {
+            "claim_ref": "CLM-7014",
+            "fraud_score": 0,
+            "triggered": [],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": false,
+                "weight": 20,
+                "detail": "reported 2 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": false,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 330 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "1 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100076"
+          },
+          "result": {
+            "policy_no": "SM-100076",
+            "holder_name": "Lorcan Kelly",
+            "holder_email": "lorcan.kelly@example.ie",
+            "vehicle_reg": "201-T-25804",
+            "vehicle_make": "Opel",
+            "vehicle_model": "Astra",
+            "vehicle_year": 2020,
+            "cover_type": "Comprehensive",
+            "excess_eur": 500,
+            "start_date": "2025-08-24",
+            "end_date": "2026-08-24",
+            "status": "Active",
+            "ncb_years": 5,
+            "annual_premium_eur": 536.13,
+            "policy_age_days": 330
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7014",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster",
+            "fraud_score": 0,
+            "rationale": "This claim involves a motorcyclist with leg injuries taken by ambulance and liability is disputed at the junction. Injury outranks repair value and contested responsibility creates litigation risk, so it should be handled as Complex by a senior adjuster. Please verify the Garda report and liability evidence."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7014",
+            "triage_band": "COMPLEX",
+            "routed_to": "senior_adjuster"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "I have classified CLM-7014 as COMPLEX and routed it to the senior adjuster because it involves a personal injury and a disputed liability, which requires careful investigation and reserve for potential litigation. Please verify the Garda report details and collect witness or scene evidence to determine fault."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7015",
+      "triage_band": "SIU_REFERRAL",
+      "routed_to": "special_investigations",
+      "fraud_score": 50,
+      "rationale": "Multiple strong fraud indicators justify SIU referral: the claimant reported the theft ten days late, has no Garda report, cannot specify the parking location or produce spare keys, and the vehicle is a total loss with no recovery. Please investigate these inconsistencies.",
+      "tool_calls": 3,
+      "seconds": 13.6,
+      "usage": {
+        "input_tokens": 5597,
+        "output_tokens": 1527
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100158"
+          },
+          "result": {
+            "policy_no": "SM-100158",
+            "holder_name": "Sorcha Walsh",
+            "holder_email": "sorcha.walsh@example.ie",
+            "vehicle_reg": "191-LK-71720",
+            "vehicle_make": "Opel",
+            "vehicle_model": "Astra",
+            "vehicle_year": 2019,
+            "cover_type": "Comprehensive",
+            "excess_eur": 250,
+            "start_date": "2025-08-22",
+            "end_date": "2026-08-22",
+            "status": "Active",
+            "ncb_years": 12,
+            "annual_premium_eur": 1235.81,
+            "policy_age_days": 332
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7015"
+          },
+          "result": {
+            "claim_ref": "CLM-7015",
+            "fraud_score": 50,
+            "triggered": [
+              "late_notification",
+              "no_police_report",
+              "total_loss_no_recovery"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": true,
+                "weight": 20,
+                "detail": "reported 10 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 332 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "0 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": true,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7015",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations",
+            "fraud_score": 50,
+            "rationale": "Multiple strong fraud indicators justify SIU referral: the claimant reported the theft ten days late, has no Garda report, cannot specify the parking location or produce spare keys, and the vehicle is a total loss with no recovery. Please investigate these inconsistencies."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7015",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is referred to the Special Investigations Unit due to significant fraud indicators: it was reported ten days late without a Garda report or spare keys, the claimant cannot recall precise details of the parking location, and it\u2019s a total-loss theft with no opportunity for inspection. An SIU investigation is warranted to check these inconsistencies."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7016",
+      "triage_band": "SIU_REFERRAL",
+      "routed_to": "special_investigations",
+      "fraud_score": 50,
+      "rationale": "With a fraud score of 50 driven by late notification, no Garda report and total-loss without recovery on a \u20ac13,200 claim, this warrants SIU referral for investigation; please verify if any fire or police report exists and inspect for evidence of malicious damage.",
+      "tool_calls": 3,
+      "seconds": 13.37,
+      "usage": {
+        "input_tokens": 5537,
+        "output_tokens": 1659
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100236"
+          },
+          "result": {
+            "policy_no": "SM-100236",
+            "holder_name": "Grainne Doherty",
+            "holder_email": "grainne.doherty@example.ie",
+            "vehicle_reg": "172-WX-72332",
+            "vehicle_make": "Skoda",
+            "vehicle_model": "Octavia",
+            "vehicle_year": 2017,
+            "cover_type": "Comprehensive",
+            "excess_eur": 750,
+            "start_date": "2026-03-01",
+            "end_date": "2027-03-01",
+            "status": "Active",
+            "ncb_years": 5,
+            "annual_premium_eur": 983.39,
+            "policy_age_days": 141
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7016"
+          },
+          "result": {
+            "claim_ref": "CLM-7016",
+            "fraud_score": 50,
+            "triggered": [
+              "late_notification",
+              "no_police_report",
+              "total_loss_no_recovery"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": true,
+                "weight": 20,
+                "detail": "reported 15 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": true,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": false,
+                "weight": 20,
+                "detail": "policy incepted 141 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "1 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": true,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": false,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7016",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations",
+            "fraud_score": 50,
+            "rationale": "With a fraud score of 50 driven by late notification, no Garda report and total-loss without recovery on a \u20ac13,200 claim, this warrants SIU referral for investigation; please verify if any fire or police report exists and inspect for evidence of malicious damage."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7016",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is referred to Special Investigations due to a fraud score of 50 driven by late notification, absence of a Garda report, and total-loss without vehicle recovery on a \u20ac13,200 fire claim. Please verify any fire or police reports, inspect for evidence of malicious damage, and confirm the market-value basis of settlement."
+        }
+      ]
+    },
+    {
+      "claim_ref": "CLM-7017",
+      "triage_band": "SIU_REFERRAL",
+      "routed_to": "special_investigations",
+      "fraud_score": 60,
+      "rationale": "Multiple occupant whiplash claims with very light vehicle damage, a high 60 fraud score driven by late notification, recent policy inception and no Garda report indicate potential fraud. Please investigate injury legitimacy and incident details further.",
+      "tool_calls": 3,
+      "seconds": 11.9,
+      "usage": {
+        "input_tokens": 5822,
+        "output_tokens": 1453
+      },
+      "transcript": [
+        {
+          "step": "tool_call",
+          "tool": "check_fraud_indicators",
+          "input": {
+            "claim_ref": "CLM-7017"
+          },
+          "result": {
+            "claim_ref": "CLM-7017",
+            "fraud_score": 60,
+            "triggered": [
+              "late_notification",
+              "recent_policy_inception",
+              "multiple_occupant_injury"
+            ],
+            "indicators": [
+              {
+                "indicator": "late_notification",
+                "triggered": true,
+                "weight": 20,
+                "detail": "reported 12 day(s) after the incident"
+              },
+              {
+                "indicator": "no_police_report",
+                "triggered": false,
+                "weight": 15,
+                "detail": "no Garda report referenced in the incident description"
+              },
+              {
+                "indicator": "no_witnesses",
+                "triggered": false,
+                "weight": 10,
+                "detail": "claimant states there were no witnesses"
+              },
+              {
+                "indicator": "recent_policy_inception",
+                "triggered": true,
+                "weight": 20,
+                "detail": "policy incepted 48 day(s) before today"
+              },
+              {
+                "indicator": "high_prior_frequency",
+                "triggered": false,
+                "weight": 15,
+                "detail": "1 claim(s) in the last 24 months"
+              },
+              {
+                "indicator": "prior_repudiation",
+                "triggered": false,
+                "weight": 20,
+                "detail": "0 previously repudiated claim(s)"
+              },
+              {
+                "indicator": "total_loss_no_recovery",
+                "triggered": false,
+                "weight": 15,
+                "detail": "total-loss claim with no vehicle available for inspection"
+              },
+              {
+                "indicator": "multiple_occupant_injury",
+                "triggered": true,
+                "weight": 20,
+                "detail": "multiple occupants each presenting injury claims"
+              }
+            ],
+            "guidance": "score >= 50 normally warrants referral to the Special Investigations Unit; 25-49 warrants adjuster scrutiny"
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "get_policy",
+          "input": {
+            "policy_no": "SM-100032"
+          },
+          "result": {
+            "policy_no": "SM-100032",
+            "holder_name": "Niamh Byrne",
+            "holder_email": "niamh.byrne@example.ie",
+            "vehicle_reg": "181-MH-85972",
+            "vehicle_make": "Renault",
+            "vehicle_model": "Clio",
+            "vehicle_year": 2018,
+            "cover_type": "Comprehensive",
+            "excess_eur": 750,
+            "start_date": "2026-06-02",
+            "end_date": "2027-06-02",
+            "status": "Active",
+            "ncb_years": 8,
+            "annual_premium_eur": 1549.32,
+            "policy_age_days": 48
+          }
+        },
+        {
+          "step": "tool_call",
+          "tool": "record_triage_decision",
+          "input": {
+            "claim_ref": "CLM-7017",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations",
+            "fraud_score": 60,
+            "rationale": "Multiple occupant whiplash claims with very light vehicle damage, a high 60 fraud score driven by late notification, recent policy inception and no Garda report indicate potential fraud. Please investigate injury legitimacy and incident details further."
+          },
+          "result": {
+            "status": "recorded",
+            "claim_ref": "CLM-7017",
+            "triage_band": "SIU_REFERRAL",
+            "routed_to": "special_investigations"
+          }
+        },
+        {
+          "step": "final_message",
+          "text": "The claim is referred to Special Investigations due to multiple occupant injury claims despite minimal vehicle damage, late reporting and a recent policy start driving a high fraud score (60). Would recommend checking the validity of the injury reports, any witness statements, and whether there\u2019s any medical evidence that corroborates the neck/back pain."
+        }
+      ]
+    }
+  ]
+}

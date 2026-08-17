@@ -1,0 +1,18 @@
+
+    To:      grainne.doherty@example.ie
+    From:    claims@shannonmutual.ie
+    Subject: Your claim notification FNOL-9023 - further information needed
+    Dear Grainne Doherty,
+    Thank you for notifying us of the incident on 2026-07-24.
+    Before we can open a claim we need to resolve the following: 1. Unfortunately there is a problem with the incident date you supplied.
+
+        Please reply to this email with the corrected details, quoting reference
+        FNOL-9023. If you believe the information you gave was correct,
+        call us on 01 555 0100 and we will review the policy record with you.
+        Kind regards,
+        Claims Department
+        Shannon Mutual Insurance
+        --
+        Generated automatically by the FNOL intake bot on
+        29 July 2026 at 15:30.
+        Rule(s) triggered: INCIDENT_DATE_INVALID

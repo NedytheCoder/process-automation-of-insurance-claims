@@ -1,0 +1,10 @@
+# Secrets - .env.example is the tracked stand-in
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# outputs/

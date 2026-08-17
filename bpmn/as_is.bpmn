@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_Process_AsIs" targetNamespace="http://shannonmutual.ie/bpmn">
+  <bpmn:collaboration id="Collab_Process_AsIs">
+    <bpmn:participant id="Pool_Process_AsIs" name="Shannon Mutual Insurance" processRef="Process_AsIs" />
+  </bpmn:collaboration>
+  <bpmn:process id="Process_AsIs" name="Motor claim handling (As-Is)" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_Process_AsIs">
+      <bpmn:lane id="lane_admin" name="Claims Administration">
+        <bpmn:flowNodeRef>s1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_handling" name="Claims Handling">
+        <bpmn:flowNodeRef>t6</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t7</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t8</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t9</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t10</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t11</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_finance" name="Finance">
+        <bpmn:flowNodeRef>t12</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e2</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="s1" name="FNOL received from broker">
+      <bpmn:outgoing>Flow_s1_t1</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="msgDef_s1" />
+    </bpmn:startEvent>
+    <bpmn:manualTask id="t1" name="Open and read FNOL attachment">
+      <bpmn:incoming>Flow_s1_t1</bpmn:incoming>
+      <bpmn:outgoing>Flow_t1_t2</bpmn:outgoing>
+    </bpmn:manualTask>
+    <bpmn:userTask id="t2" name="Look up policy on policy system">
+      <bpmn:incoming>Flow_t1_t2</bpmn:incoming>
+      <bpmn:outgoing>Flow_t2_t3</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="t3" name="Check eligibility against policy terms">
+      <bpmn:incoming>Flow_t2_t3</bpmn:incoming>
+      <bpmn:outgoing>Flow_t3_g1</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="g1" name="Eligible?">
+      <bpmn:incoming>Flow_t3_g1</bpmn:incoming>
+      <bpmn:outgoing>Flow_g1_t4</bpmn:outgoing>
+      <bpmn:outgoing>Flow_g1_t5</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="t4" name="Draft and send query letter">
+      <bpmn:incoming>Flow_g1_t4</bpmn:incoming>
+      <bpmn:outgoing>Flow_t4_e1</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:endEvent id="e1" name="Claim not opened">
+      <bpmn:incoming>Flow_t4_e1</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:userTask id="t5" name="Key claim into ClaimsPortal">
+      <bpmn:incoming>Flow_g1_t5</bpmn:incoming>
+      <bpmn:outgoing>Flow_t5_t6</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:manualTask id="t6" name="Read narrative and judge severity">
+      <bpmn:incoming>Flow_t5_t6</bpmn:incoming>
+      <bpmn:outgoing>Flow_t6_t7</bpmn:outgoing>
+    </bpmn:manualTask>
+    <bpmn:userTask id="t7" name="Retrieve claimant claim history">
+      <bpmn:incoming>Flow_t6_t7</bpmn:incoming>
+      <bpmn:outgoing>Flow_t7_t8</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:manualTask id="t8" name="Complete counter- fraud checklist">
+      <bpmn:incoming>Flow_t7_t8</bpmn:incoming>
+      <bpmn:outgoing>Flow_t8_g2</bpmn:outgoing>
+    </bpmn:manualTask>
+    <bpmn:exclusiveGateway id="g2" name="Triage outcome?">
+      <bpmn:incoming>Flow_t8_g2</bpmn:incoming>
+      <bpmn:outgoing>Flow_g2_t9</bpmn:outgoing>
+      <bpmn:outgoing>Flow_g2_t10</bpmn:outgoing>
+      <bpmn:outgoing>Flow_g2_t11</bpmn:outgoing>
+      <bpmn:outgoing>Flow_g2_t12</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="t9" name="Assign to senior adjuster">
+      <bpmn:incoming>Flow_g2_t9</bpmn:incoming>
+      <bpmn:outgoing>Flow_t9_e2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="t10" name="Assign to claims handler">
+      <bpmn:incoming>Flow_g2_t10</bpmn:incoming>
+      <bpmn:outgoing>Flow_t10_e2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="t11" name="Refer to Special Investigations">
+      <bpmn:incoming>Flow_g2_t11</bpmn:incoming>
+      <bpmn:outgoing>Flow_t11_e2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="t12" name="Issue settlement payment">
+      <bpmn:incoming>Flow_g2_t12</bpmn:incoming>
+      <bpmn:outgoing>Flow_t12_e2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:endEvent id="e2" name="Claim concluded">
+      <bpmn:incoming>Flow_t9_e2</bpmn:incoming>
+      <bpmn:incoming>Flow_t10_e2</bpmn:incoming>
+      <bpmn:incoming>Flow_t11_e2</bpmn:incoming>
+      <bpmn:incoming>Flow_t12_e2</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_s1_t1" sourceRef="s1" targetRef="t1" />
+    <bpmn:sequenceFlow id="Flow_t1_t2" sourceRef="t1" targetRef="t2" />
+    <bpmn:sequenceFlow id="Flow_t2_t3" sourceRef="t2" targetRef="t3" />
+    <bpmn:sequenceFlow id="Flow_t3_g1" sourceRef="t3" targetRef="g1" />
+    <bpmn:sequenceFlow id="Flow_g1_t4" name="no" sourceRef="g1" targetRef="t4" />
+    <bpmn:sequenceFlow id="Flow_t4_e1" sourceRef="t4" targetRef="e1" />
+    <bpmn:sequenceFlow id="Flow_g1_t5" name="yes" sourceRef="g1" targetRef="t5" />
+    <bpmn:sequenceFlow id="Flow_t5_t6" sourceRef="t5" targetRef="t6" />
+    <bpmn:sequenceFlow id="Flow_t6_t7" sourceRef="t6" targetRef="t7" />
+    <bpmn:sequenceFlow id="Flow_t7_t8" sourceRef="t7" targetRef="t8" />
+    <bpmn:sequenceFlow id="Flow_t8_g2" sourceRef="t8" targetRef="g2" />
+    <bpmn:sequenceFlow id="Flow_g2_t9" name="complex" sourceRef="g2" targetRef="t9" />
+    <bpmn:sequenceFlow id="Flow_g2_t10" name="standard" sourceRef="g2" targetRef="t10" />
+    <bpmn:sequenceFlow id="Flow_g2_t11" name="suspected fraud" sourceRef="g2" targetRef="t11" />
+    <bpmn:sequenceFlow id="Flow_g2_t12" name="fast track" sourceRef="g2" targetRef="t12" />
+    <bpmn:sequenceFlow id="Flow_t9_e2" sourceRef="t9" targetRef="e2" />
+    <bpmn:sequenceFlow id="Flow_t10_e2" sourceRef="t10" targetRef="e2" />
+    <bpmn:sequenceFlow id="Flow_t11_e2" sourceRef="t11" targetRef="e2" />
+    <bpmn:sequenceFlow id="Flow_t12_e2" sourceRef="t12" targetRef="e2" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collab_Process_AsIs">
+      <bpmndi:BPMNShape id="Shape_Pool" bpmnElement="Pool_Process_AsIs" isHorizontal="true">
+        <dc:Bounds x="40" y="40" width="1304" height="700" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_lane_admin" bpmnElement="lane_admin" isHorizontal="true">
+        <dc:Bounds x="70" y="40" width="1274" height="260" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_lane_handling" bpmnElement="lane_handling" isHorizontal="true">
+        <dc:Bounds x="70" y="300" width="1274" height="290" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_lane_finance" bpmnElement="lane_finance" isHorizontal="true">
+        <dc:Bounds x="70" y="590" width="1274" height="150" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_s1" bpmnElement="s1">
+        <dc:Bounds x="164" y="177" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t1" bpmnElement="t1">
+        <dc:Bounds x="234" y="160" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t2" bpmnElement="t2">
+        <dc:Bounds x="424" y="160" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t3" bpmnElement="t3">
+        <dc:Bounds x="614" y="160" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_g1" bpmnElement="g1">
+        <dc:Bounds x="824" y="175" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t4" bpmnElement="t4">
+        <dc:Bounds x="914" y="65" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_e1" bpmnElement="e1">
+        <dc:Bounds x="1134" y="82" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t5" bpmnElement="t5">
+        <dc:Bounds x="934" y="160" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t6" bpmnElement="t6">
+        <dc:Bounds x="234" y="410" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t7" bpmnElement="t7">
+        <dc:Bounds x="424" y="410" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t8" bpmnElement="t8">
+        <dc:Bounds x="614" y="410" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_g2" bpmnElement="g2">
+        <dc:Bounds x="824" y="425" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t9" bpmnElement="t9">
+        <dc:Bounds x="934" y="315" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t10" bpmnElement="t10">
+        <dc:Bounds x="934" y="410" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t11" bpmnElement="t11">
+        <dc:Bounds x="934" y="505" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_t12" bpmnElement="t12">
+        <dc:Bounds x="934" y="630" width="150" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_e2" bpmnElement="e2">
+        <dc:Bounds x="1194" y="647" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_Flow_s1_t1" bpmnElement="Flow_s1_t1">
+        <di:waypoint x="204" y="197" />
+        <di:waypoint x="234" y="197" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t1_t2" bpmnElement="Flow_t1_t2">
+        <di:waypoint x="384" y="197" />
+        <di:waypoint x="424" y="197" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t2_t3" bpmnElement="Flow_t2_t3">
+        <di:waypoint x="574" y="197" />
+        <di:waypoint x="614" y="197" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t3_g1" bpmnElement="Flow_t3_g1">
+        <di:waypoint x="764" y="197" />
+        <di:waypoint x="824" y="197" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g1_t4" bpmnElement="Flow_g1_t4">
+        <di:waypoint x="846" y="175" />
+        <di:waypoint x="846" y="102" />
+        <di:waypoint x="914" y="102" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t4_e1" bpmnElement="Flow_t4_e1">
+        <di:waypoint x="1064" y="102" />
+        <di:waypoint x="1134" y="102" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g1_t5" bpmnElement="Flow_g1_t5">
+        <di:waypoint x="868" y="197" />
+        <di:waypoint x="934" y="197" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t5_t6" bpmnElement="Flow_t5_t6">
+        <di:waypoint x="1009" y="234" />
+        <di:waypoint x="1009" y="268" />
+        <di:waypoint x="309" y="268" />
+        <di:waypoint x="309" y="410" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t6_t7" bpmnElement="Flow_t6_t7">
+        <di:waypoint x="384" y="447" />
+        <di:waypoint x="424" y="447" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t7_t8" bpmnElement="Flow_t7_t8">
+        <di:waypoint x="574" y="447" />
+        <di:waypoint x="614" y="447" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t8_g2" bpmnElement="Flow_t8_g2">
+        <di:waypoint x="764" y="447" />
+        <di:waypoint x="824" y="447" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g2_t9" bpmnElement="Flow_g2_t9">
+        <di:waypoint x="846" y="425" />
+        <di:waypoint x="846" y="352" />
+        <di:waypoint x="934" y="352" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g2_t10" bpmnElement="Flow_g2_t10">
+        <di:waypoint x="868" y="447" />
+        <di:waypoint x="934" y="447" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g2_t11" bpmnElement="Flow_g2_t11">
+        <di:waypoint x="846" y="469" />
+        <di:waypoint x="846" y="542" />
+        <di:waypoint x="934" y="542" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_g2_t12" bpmnElement="Flow_g2_t12">
+        <di:waypoint x="846" y="469" />
+        <di:waypoint x="846" y="667" />
+        <di:waypoint x="934" y="667" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t9_e2" bpmnElement="Flow_t9_e2">
+        <di:waypoint x="1084" y="352" />
+        <di:waypoint x="1214" y="352" />
+        <di:waypoint x="1214" y="647" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t10_e2" bpmnElement="Flow_t10_e2">
+        <di:waypoint x="1084" y="447" />
+        <di:waypoint x="1214" y="447" />
+        <di:waypoint x="1214" y="647" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t11_e2" bpmnElement="Flow_t11_e2">
+        <di:waypoint x="1084" y="542" />
+        <di:waypoint x="1214" y="542" />
+        <di:waypoint x="1214" y="647" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_t12_e2" bpmnElement="Flow_t12_e2">
+        <di:waypoint x="1084" y="667" />
+        <di:waypoint x="1194" y="667" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

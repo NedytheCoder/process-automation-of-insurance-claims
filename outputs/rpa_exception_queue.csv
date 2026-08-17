@@ -1,0 +1,8 @@
+submission_id,rules_failed,detail,query_letter
+FNOL-9018,POLICY_NOT_FOUND,POLICY_NOT_FOUND: policy SM-999999 does not exist on the policy system,FNOL-9018_query.txt
+FNOL-9019,POLICY_NOT_ACTIVE|POLICY_NOT_IN_FORCE,"POLICY_NOT_ACTIVE: policy status is Lapsed, not Active; POLICY_NOT_IN_FORCE: incident date 2026-06-28 falls outside the period of cover 2025-06-03 to 2026-06-03",FNOL-9019_query.txt
+FNOL-9020,POLICY_NOT_ACTIVE,"POLICY_NOT_ACTIVE: policy status is Cancelled, not Active",FNOL-9020_query.txt
+FNOL-9021,REG_MISMATCH,REG_MISMATCH: registration 222-C-38193 does not match the insured vehicle 141-L-77685,FNOL-9021_query.txt
+FNOL-9022,MISSING_MANDATORY,MISSING_MANDATORY: required field(s) not supplied: estimate_eur,FNOL-9022_query.txt
+FNOL-9023,INCIDENT_DATE_INVALID,INCIDENT_DATE_INVALID: incident date 2026-07-24 is after the date reported 2026-07-20,FNOL-9023_query.txt
+FNOL-9024,COVER_EXCLUDES_LOSS,COVER_EXCLUDES_LOSS: policy is Third Party Only and the loss claimed is own damage,FNOL-9024_query.txt

@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Claim register{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>Claim register</h1>
+  <p class="sub">{{ claims|length }} claim(s) on file.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Claim ref</th>
+        <th>FNOL</th>
+        <th>Policy</th>
+        <th>Incident</th>
+        <th>Estimate</th>
+        <th>Triage</th>
+        <th>Routed to</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in claims %}
+      <tr>
+        <td><strong>{{ c['claim_ref'] }}</strong></td>
+        <td>{{ c['submission_id'] }}</td>
+        <td>{{ c['policy_no'] }}</td>
+        <td>{{ c['incident_date'] }}</td>
+        <td>{{ '%.2f'|format(c['estimate_eur']) if c['estimate_eur'] is not none else '&mdash;'|safe }}</td>
+        <td>{% if c['triage_band'] %}<span class="pill">{{ c['triage_band'] }}</span>{% else %}&mdash;{% endif %}</td>
+        <td>{{ c['routed_to'] or '&mdash;'|safe }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="7" style="color:#64748b;">No claims registered yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

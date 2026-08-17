@@ -1,0 +1,7 @@
+Python 3.11+
+openpyxl>=3.1        
+python-dotenv>=1.0 
+flask>=3.0           
+selenium>=4.20       
+requests>=2.32        
+openai>=1.40       

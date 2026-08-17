@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Claim raised{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="ok">Claim successfully registered on the claims register.</div>
+  <h1>Claim reference</h1>
+  <p class="sub">Quote this reference in all correspondence with the claimant.</p>
+  <p class="ref" id="claim-ref">{{ claim_ref }}</p>
+  <p style="font-size:13px;color:#64748b;">
+    Raised from FNOL submission <strong id="submission-id">{{ submission_id }}</strong>.
+  </p>
+  <p style="margin-top:22px;">
+    <a href="/claims/new">Register another claim</a> &nbsp;|&nbsp;
+    <a href="/claims">View claim register</a>
+  </p>
+</div>
+{% endblock %}

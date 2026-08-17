@@ -1,0 +1,244 @@
+{
+  "summary": {
+    "run_at": "2026-07-29T15:30:08",
+    "transport": "selenium",
+    "submissions_processed": 25,
+    "registered_straight_through": 1,
+    "referred_to_exception_queue": 7,
+    "errors": 17,
+    "straight_through_rate_pct": 4.0,
+    "total_seconds": 24.32,
+    "avg_seconds_per_submission": 0.97
+  },
+  "items": [
+    {
+      "submission_id": "FNOL-9001",
+      "file": "FNOL-9001.xlsx",
+      "rules_failed": [],
+      "outcome": "REGISTERED",
+      "claim_ref": "CLM-7001",
+      "seconds": 8.264
+    },
+    {
+      "submission_id": "FNOL-9002",
+      "file": "FNOL-9002.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 5.624
+    },
+    {
+      "submission_id": "FNOL-9003",
+      "file": "FNOL-9003.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.027
+    },
+    {
+      "submission_id": "FNOL-9004",
+      "file": "FNOL-9004.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.068
+    },
+    {
+      "submission_id": "FNOL-9005",
+      "file": "FNOL-9005.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.046
+    },
+    {
+      "submission_id": "FNOL-9006",
+      "file": "FNOL-9006.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.032
+    },
+    {
+      "submission_id": "FNOL-9007",
+      "file": "FNOL-9007.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.048
+    },
+    {
+      "submission_id": "FNOL-9008",
+      "file": "FNOL-9008.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.033
+    },
+    {
+      "submission_id": "FNOL-9009",
+      "file": "FNOL-9009.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.039
+    },
+    {
+      "submission_id": "FNOL-9010",
+      "file": "FNOL-9010.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.034
+    },
+    {
+      "submission_id": "FNOL-9011",
+      "file": "FNOL-9011.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.024
+    },
+    {
+      "submission_id": "FNOL-9012",
+      "file": "FNOL-9012.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.03
+    },
+    {
+      "submission_id": "FNOL-9013",
+      "file": "FNOL-9013.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.031
+    },
+    {
+      "submission_id": "FNOL-9014",
+      "file": "FNOL-9014.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.056
+    },
+    {
+      "submission_id": "FNOL-9015",
+      "file": "FNOL-9015.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.151
+    },
+    {
+      "submission_id": "FNOL-9016",
+      "file": "FNOL-9016.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.078
+    },
+    {
+      "submission_id": "FNOL-9017",
+      "file": "FNOL-9017.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.048
+    },
+    {
+      "submission_id": "FNOL-9018",
+      "file": "FNOL-9018.xlsx",
+      "rules_failed": [
+        "POLICY_NOT_FOUND"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "POLICY_NOT_FOUND: policy SM-999999 does not exist on the policy system",
+      "query_letter": "FNOL-9018_query.txt",
+      "seconds": 0.02
+    },
+    {
+      "submission_id": "FNOL-9019",
+      "file": "FNOL-9019.xlsx",
+      "rules_failed": [
+        "POLICY_NOT_ACTIVE",
+        "POLICY_NOT_IN_FORCE"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "POLICY_NOT_ACTIVE: policy status is Lapsed, not Active; POLICY_NOT_IN_FORCE: incident date 2026-06-28 falls outside the period of cover 2025-06-03 to 2026-06-03",
+      "query_letter": "FNOL-9019_query.txt",
+      "seconds": 0.033
+    },
+    {
+      "submission_id": "FNOL-9020",
+      "file": "FNOL-9020.xlsx",
+      "rules_failed": [
+        "POLICY_NOT_ACTIVE"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "POLICY_NOT_ACTIVE: policy status is Cancelled, not Active",
+      "query_letter": "FNOL-9020_query.txt",
+      "seconds": 0.03
+    },
+    {
+      "submission_id": "FNOL-9021",
+      "file": "FNOL-9021.xlsx",
+      "rules_failed": [
+        "REG_MISMATCH"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "REG_MISMATCH: registration 222-C-38193 does not match the insured vehicle 141-L-77685",
+      "query_letter": "FNOL-9021_query.txt",
+      "seconds": 0.094
+    },
+    {
+      "submission_id": "FNOL-9022",
+      "file": "FNOL-9022.xlsx",
+      "rules_failed": [
+        "MISSING_MANDATORY"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "MISSING_MANDATORY: required field(s) not supplied: estimate_eur",
+      "query_letter": "FNOL-9022_query.txt",
+      "seconds": 0.018
+    },
+    {
+      "submission_id": "FNOL-9023",
+      "file": "FNOL-9023.xlsx",
+      "rules_failed": [
+        "INCIDENT_DATE_INVALID"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "INCIDENT_DATE_INVALID: incident date 2026-07-24 is after the date reported 2026-07-20",
+      "query_letter": "FNOL-9023_query.txt",
+      "seconds": 0.154
+    },
+    {
+      "submission_id": "FNOL-9024",
+      "file": "FNOL-9024.xlsx",
+      "rules_failed": [
+        "COVER_EXCLUDES_LOSS"
+      ],
+      "outcome": "REFERRED",
+      "claim_ref": null,
+      "detail": "COVER_EXCLUDES_LOSS: policy is Third Party Only and the loss claimed is own damage",
+      "query_letter": "FNOL-9024_query.txt",
+      "seconds": 0.071
+    },
+    {
+      "submission_id": "FNOL-9025",
+      "file": "FNOL-9025.xlsx",
+      "rules_failed": [],
+      "outcome": "ERROR",
+      "error": "NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.187)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff678270d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff678270d80+15600]\n\tchromedriver!(No symbol) [0x7ff677dc594d]\n\tchromedriver!(No symbol) [0x7ff677d9c792]\n\tchromedriver!(No symbol) [0x7ff677e50536]\n\tchromedriver!(No symbol) [0x7ff677e6d902]\n\tchromedriver!(No symbol) [0x7ff677e12e6c]\n\tchromedriver!(No symbol) [0x7ff677e13d93]\n\tchromedriver!GetHandleVerifier [0x7ff678856431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff678850a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff678875865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff67828dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff67829661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff67827ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff67827ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff67825d9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ffdc89ee957+17]\n\tntdll!RtlUserThreadStart [0x7ffdca2cad6c+2c]\n",
+      "seconds": 0.052
+    }
+  ]
+}

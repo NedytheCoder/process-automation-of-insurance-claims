@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}New claim{% endblock %}
+{% block content %}
+<div class="card">
+  <h1>Register new claim</h1>
+  <p class="sub">
+    Please fill in the form below to register a new claim. Fields marked with an asterisk (*) are mandatory.
+  </p>
+  <form method="post" id="claim-form">
+    <div class="row">
+      <div class="field">
+        <label for="submission_id">FNOL submission ID *</label>
+        <input type="text" id="submission_id" name="submission_id" required>
+      </div>
+      <div class="field">
+        <label for="policy_no">Policy number *</label>
+        <input type="text" id="policy_no" name="policy_no" required>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="incident_date">Incident date *</label>
+        <input type="text" id="incident_date" name="incident_date" placeholder="YYYY-MM-DD" required>
+      </div>
+      <div class="field">
+        <label for="reported_date">Date reported *</label>
+        <input type="text" id="reported_date" name="reported_date" placeholder="YYYY-MM-DD" required>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="estimate_eur">Repair estimate (EUR)</label>
+        <input type="text" id="estimate_eur" name="estimate_eur">
+      </div>
+      <div class="field">
+        <label for="excess_eur">Policy excess (EUR)</label>
+        <input type="text" id="excess_eur" name="excess_eur">
+      </div>
+    </div>
+    <div class="field">
+      <label for="description">Incident description *</label>
+      <textarea id="description" name="description" required></textarea>
+    </div>
+    <div class="field">
+      <label for="validation_state">Validation outcome</label>
+      <select id="validation_state" name="validation_state">
+        <option value="VALID">VALID &mdash; passed all eligibility checks</option>
+        <option value="REFERRED">REFERRED &mdash; manual review required</option>
+      </select>
+    </div>
+    <button type="submit" id="btn-submit">Raise claim</button>
+  </form>
+</div>
+{% endblock %}
